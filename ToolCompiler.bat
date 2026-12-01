@@ -87,6 +87,7 @@ if defined esc (
 goto escLoop
 
 :USAGE
-echo USAGE: ToolCompiler [output]
+set "name=%~n0"
+echo Usage: %name% [output]
 echo Runs on all .bat and .ps1 files in the current directory.
 exit /b 1
