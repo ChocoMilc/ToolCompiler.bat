@@ -5,6 +5,8 @@ set "caret=^"
 set "directory=%CD%"
 set "output=%~1"
 if not defined output goto USAGE
+set "ARGS= %* "
+if not "!ARGS: /? =!"=="!ARGS!" goto USAGE
 
 for %%O in ("%output%") do set "outfull=%%~fO"
 
