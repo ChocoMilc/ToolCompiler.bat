@@ -5,6 +5,7 @@ set "caret=^"
 set "directory=%CD%"
 set "output=%~1"
 if not defined output goto USAGE
+
 for %%O in ("%output%") do set "outfull=%%~fO"
 
 (
@@ -52,6 +53,7 @@ for %%F in ("%directory%\*.bat" "%directory%\*.ps1") do (
     )
 )
 
+echo(rename "%%~f0" "%%~n0-USED%%~x0" >> %output%
 echo Done.
 exit /b 0
 
